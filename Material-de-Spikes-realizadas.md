@@ -1,4 +1,3 @@
-# Material de Spikes realizadas
 
 ## Banco de dados
 
