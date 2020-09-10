@@ -6,7 +6,9 @@
 ## React
 
 ## Pipeline
-* [file:///C:/Users/aline/OneDrive/Diversos/Downloads/Pipelines%20de%20ambientes.pdf]
+*[Sobre](https://drive.google.com/file/d/1FhcKwlGjuXbKcXFrhYkivQabwJH4Hcoz/view?usp=sharing)
+*[Heroku](https://devcenter.heroku.com/categories/reference)
+*[CircleCI](https://circleci.com/docs/2.0/getting-started/#section=getting-started)
 
 ## Emails
 
