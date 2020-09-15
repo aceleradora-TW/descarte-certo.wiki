@@ -27,10 +27,10 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 ### QA: pronto
 - Critérios de aceitação validados em ambiente diferente daquele que foi feito o desenvolvimento
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
-- Branch mergeado e modificações disponíveis em produção
+- Branch mergeado e modificações disponíveis em homologação
 
 ### Aceitação: em andamento
 - Item selecionado para apresentação no próximo showcase
 
 ### Aceitação pronto
-- Item aceito no showcase ou modificações sugeridas no showcase implementadas e disponíveis em homologação
+- Item aceito no showcase ou modificações sugeridas no showcase implementadas e disponíveis em produção
