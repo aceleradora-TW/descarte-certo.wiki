@@ -3,14 +3,15 @@
 Abaixo os critérios para que as histórias de usuário possam ser movidas entre os diferentes estágios.
 
 ### Priorizado
-- Item priorizado pela PO como necessário para o objetivo atual da entrega 
+- Item priorizado pela PO como necessário dentro da entrega atual
 
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
 
 ### Desenvolvimento: pronto
 - Item desenvolvido em par
-- Todo o código commitado em branch específico e atualizado contra a última versão do master
+- Todo o código commitado em branch específico
+- Código atualizado contra a última versão do master
 - Código cobrindo todos os critérios de aceitação identificados
 - Testes locais realizados pelos desenvolvedores
 - Código seguindo as convenções acordadas pela equipe
@@ -27,6 +28,8 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 ### QA: pronto
 - Critérios de aceitação validados em ambiente diferente daquele que foi feito o desenvolvimento
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
+- Interface consistente com os padrões estabelecidos para a aplicação
+- Interface responsiva
 - Branch mergeado e modificações disponíveis em homologação
 
 ### Aceitação: em andamento
