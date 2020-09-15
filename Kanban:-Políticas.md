@@ -1,6 +1,6 @@
-## Itens de backlog
+## Histórias de Usuário
 
-Abaixo os critérios para que os itens de backlog possam ser movidos entre os diferentes estágios.
+Abaixo os critérios para que as histórias de usuário possam ser movidas entre os diferentes estágios.
 
 ### Priorizado
 - Item priorizado pela PO como necessário para o objetivo atual da entrega 
