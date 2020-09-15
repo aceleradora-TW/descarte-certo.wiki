@@ -16,7 +16,7 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 - Código seguindo as convenções acordadas pela equipe
 
 ### Code review: em andamento
-- Item selecionado ou designado para code review para algum mentor técnico
+- Item selecionado ou designado para code review para algum mentor técnico através de um pull request
 
 ### Code review: pronto
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
