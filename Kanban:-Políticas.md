@@ -23,7 +23,7 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
 
 ### QA: em andamento
-- Item testado por dupla ou por pessoa diferente da quem fez o desenvolvimento
+- Item testado por dupla ou por pessoa diferente da que fez o desenvolvimento
 
 ### QA: pronto
 - Critérios de aceitação validados em ambiente diferente daquele que foi feito o desenvolvimento
