@@ -11,7 +11,6 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 ### Desenvolvimento: pronto
 - Item desenvolvido em par
 - Todo o código commitado em branch específico
-- Branch esta atualizado com as últimas modificações do branch master
 - Código atualizado contra a última versão do master
 - Código cobrindo todos os critérios de aceitação identificados
 - Testes locais realizados pelos desenvolvedores
