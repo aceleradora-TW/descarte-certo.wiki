@@ -15,6 +15,7 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 - Código cobrindo todos os critérios de aceitação identificados
 - Testes locais realizados pelos desenvolvedores
 - Código seguindo as convenções acordadas pela equipe
+- Build CI do branch rodando com sucesso 
 
 ### Code review: em andamento
 - Item selecionado ou designado para code review para algum mentor técnico através de um pull request
