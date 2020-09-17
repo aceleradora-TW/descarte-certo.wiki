@@ -9,7 +9,7 @@
 * [Heroku](https://devcenter.heroku.com/categories/reference)
 * [CircleCI](https://circleci.com/docs/2.0/getting-started/#section=getting-started)
 * [CircleCI - Descarte Certo](https://app.circleci.com/pipelines/github/aceleradora-TW)
-* [Heroku - Descarte Certo](https://descartecerto.herokuapp.com/)
+* [Heroku - Descarte Certo](https://dashboard.heroku.com/apps/descartecerto)
 
 ## Emails
 
