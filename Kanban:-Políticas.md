@@ -9,8 +9,9 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 - Dupla designada para identificar critérios de aceitação junto as POs
 
 ### Especificação: pronto
-- Critérios elaborados de forma colaborativa com equipe + POs
+- Critérios forem elaborados de forma colaborativa com equipe + POs
 - Todos os critérios de aceitação forem aceitos pelas POs
+- História é pequena o suficiente para ser entregue em uma semana
 
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
