@@ -18,6 +18,7 @@ Abaixo os critérios para que as histórias de usuário possam ser movidas entre
 - Build CI do branch rodando com sucesso 
 
 ### Code review: em andamento
+- Todo o código que vai para produção passa por code review
 - Item selecionado ou designado para code review para algum mentor técnico através de um pull request
 
 ### Code review: pronto
