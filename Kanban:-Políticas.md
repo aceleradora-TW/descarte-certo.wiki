@@ -38,14 +38,14 @@ Somente para itens que modificam código
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
 
 ### QA: em andamento
-- Item testado por dupla ou por pessoa diferente da que fez o desenvolvimento
+- Item designado para dupla ou para pessoa diferente da que fez o desenvolvimento
 
 ### QA: pronto
 - Interface consistente com os padrões estabelecidos para a aplicação
 - Interface responsiva
-- Critérios de aceitação validados em ambiente e por pessoas diferentes daquelas que fizeram o desenvolvimento
+- Critérios de aceitação verificados
 - Teste exploratório realizado para validação comportamento geral de funcionalidades relacionadas
-- Branch mergeado e modificações disponíveis em homologação
+- (quando código) Branch mergeado e modificações disponíveis em homologação
 
 ### Aceitação: em andamento
 - Item selecionado para apresentação no próximo showcase
