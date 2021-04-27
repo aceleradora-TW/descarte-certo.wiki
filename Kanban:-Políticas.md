@@ -2,16 +2,16 @@
 
 Abaixo os critérios para que as histórias de usuário possam ser movidas entre os diferentes estágios.
 
-### Priorizado
-- Item priorizado pela PO como necessário dentro da entrega atual
+### Selecionado
+- Item priorizado pela PO como necessário dentro dos nosso objetivos prioritários
 
 ### Especificação: em andamento
 - Dupla designada para identificar critérios de aceitação junto as POs
 
 ### Especificação: pronto
-- Critérios forem elaborados de forma colaborativa com equipe + POs
+- Critérios foram elaborados de forma colaborativa com equipe (pelo menos duas pessoas) + POs
 - Todos os critérios de aceitação forem aceitos pelas POs
-- História é pequena o suficiente para ser entregue em uma semana
+- Item é pequeno o suficiente para ser entregue em uma semana
 
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
