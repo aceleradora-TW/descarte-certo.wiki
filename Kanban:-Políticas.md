@@ -3,7 +3,7 @@
 Abaixo os critérios para que os itens de backlog possam ser movidos entre os diferentes estágios.
 
 ### Selecionado
-- Item priorizado pela PO como necessário dentro dos nosso objetivos prioritários
+- Item priorizado pela PO como necessário dentro dos nossos objetivos prioritários
 
 ### Especificação: em andamento
 - Dupla designada para identificar critérios de aceitação junto as POs
