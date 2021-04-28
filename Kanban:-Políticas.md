@@ -39,6 +39,7 @@ Somente para itens que modificam código
 - Ajustes relevantes que foram identificados na code review adicionados no branch pela dupla que fez o desenvolvimento
 
 ### QA: em andamento
+Somente para itens que modificam código
 - Item designado para dupla ou para pessoa diferente da que fez o desenvolvimento
 
 ### QA: pronto
