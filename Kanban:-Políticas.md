@@ -15,6 +15,8 @@ Abaixo os critérios para que os itens de backlog possam ser movidos entre os di
 
 ### Desenvolvimento: em andamento
 - Item selecionado por uma dupla para ser desenvolvido
+- Cada card é trabalhado por no máximo uma dupla, outros colegas podem entrar temporariamente para ajudar em alguma questão específica, mas não ficam atribuidos ao card
+- Duplas não pode trabalhar junta mais do que uma semana
 
 ### Desenvolvimento: pronto
 - Item desenvolvido em par
