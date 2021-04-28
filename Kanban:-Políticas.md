@@ -27,7 +27,6 @@ Para itens que envolvem código
 - Código atualizado contra a última versão do master
 - Testes locais realizados pelos desenvolvedores
 - Código seguindo as convenções acordadas pela equipe
-- Build CI do branch rodando com sucesso 
 
 ### Code review: em andamento
 
